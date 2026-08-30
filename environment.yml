@@ -1,0 +1,22 @@
+name: affordance-grounding
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - pytorch-cuda=12.1
+  - numpy=2.0.1
+  - scipy
+  - pandas
+  - matplotlib
+  - pillow
+  - opencv
+  - pytest
+  - pip:
+      - transformers==4.57.0
+      - accelerate==1.8.1
+      - qwen-vl-utils==0.0.11

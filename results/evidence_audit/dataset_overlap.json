@@ -1,0 +1,134 @@
+{
+  "formal_sets_unchanged": true,
+  "diagnostic_only": true,
+  "common_sample_ids": 207,
+  "same_image_and_gt_files": 206,
+  "same_image_and_gt_pixels": 206,
+  "gt_file_differences": [
+    "type_on/laptop/laptop_001401.jpg"
+  ],
+  "agd_unique_image_hashes": 227,
+  "hico_unique_image_hashes": 122,
+  "hico_overlapping_image_samples": 207,
+  "hico_new_image_samples": 109,
+  "hico_new_unique_images": 52,
+  "new_image_sample_statistics": {
+    "num_samples": 109,
+    "bootstrap_iterations": 50000,
+    "seed": 42,
+    "metrics": {
+      "KLD": {
+        "top1_mean": 1.162326506887419,
+        "ltpa_mean": 1.1159849193112552,
+        "observed_delta": -0.04634158757616398,
+        "bootstrap_mean": -0.04631363992745766,
+        "ci_low": -0.08410688194780311,
+        "ci_high": -0.006769216244586641,
+        "wins": 65,
+        "losses": 43,
+        "ties": 1,
+        "sign_test_p": 0.04280722079922558,
+        "wilcoxon_stat": 1953.0,
+        "wilcoxon_p": 0.00240942122516485,
+        "cohen_dz": -0.2258937828060568
+      },
+      "SIM": {
+        "top1_mean": 0.4322027718580414,
+        "ltpa_mean": 0.437132776971744,
+        "observed_delta": 0.004930005113702603,
+        "bootstrap_mean": 0.004944243597514295,
+        "ci_low": -0.0006113044518004513,
+        "ci_high": 0.01035417141486313,
+        "wins": 65,
+        "losses": 43,
+        "ties": 1,
+        "sign_test_p": 0.04280722079922558,
+        "wilcoxon_stat": 2192.0,
+        "wilcoxon_p": 0.021339583070926836,
+        "cohen_dz": 0.1688544510470296
+      },
+      "NSS": {
+        "top1_mean": 1.212670393851994,
+        "ltpa_mean": 1.2534009638853962,
+        "observed_delta": 0.04073057003340169,
+        "bootstrap_mean": 0.04068657566095682,
+        "ci_low": -0.0016923296808095242,
+        "ci_high": 0.0830334677979099,
+        "wins": 68,
+        "losses": 40,
+        "ties": 1,
+        "sign_test_p": 0.009057983337532566,
+        "wilcoxon_stat": 2129.0,
+        "wilcoxon_p": 0.01259479900113832,
+        "cohen_dz": 0.18037629581777098
+      }
+    }
+  },
+  "new_image_rescue": {
+    "index_misses": 93,
+    "rescues": 21,
+    "rate": 0.22580645161290322
+  },
+  "cluster_bootstrap": {
+    "agd_all": {
+      "num_image_clusters": 227,
+      "iterations": 50000,
+      "seed": 42,
+      "weighting": "resample exact-image clusters; pooled sample-weighted mean within each bootstrap draw",
+      "metrics": {
+        "KLD": {
+          "ci_low": -0.029587120033338365,
+          "ci_high": -0.015303621794518132
+        },
+        "SIM": {
+          "ci_low": 0.002238225438311798,
+          "ci_high": 0.0053515205466548605
+        },
+        "NSS": {
+          "ci_low": 0.018731727200140488,
+          "ci_high": 0.04165872373755936
+        }
+      }
+    },
+    "hico_all": {
+      "num_image_clusters": 122,
+      "iterations": 50000,
+      "seed": 42,
+      "weighting": "resample exact-image clusters; pooled sample-weighted mean within each bootstrap draw",
+      "metrics": {
+        "KLD": {
+          "ci_low": -0.042928634676984406,
+          "ci_high": -0.013729790724740816
+        },
+        "SIM": {
+          "ci_low": 0.0005699183450551756,
+          "ci_high": 0.005656244489454241
+        },
+        "NSS": {
+          "ci_low": 0.015912919855570678,
+          "ci_high": 0.05641683792399064
+        }
+      }
+    },
+    "hico_new": {
+      "num_image_clusters": 52,
+      "iterations": 50000,
+      "seed": 42,
+      "weighting": "resample exact-image clusters; pooled sample-weighted mean within each bootstrap draw",
+      "metrics": {
+        "KLD": {
+          "ci_low": -0.08099057970778528,
+          "ci_high": -0.012610343193570631
+        },
+        "SIM": {
+          "ci_low": -9.432237958496869e-05,
+          "ci_high": 0.010146007716190182
+        },
+        "NSS": {
+          "ci_low": -0.0008918116440359548,
+          "ci_high": 0.08395912059519448
+        }
+      }
+    }
+  }
+}

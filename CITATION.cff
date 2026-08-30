@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the TokAG paper listed below."
+title: "Zero-Shot Affordance Grounding with Local Token-Pair Aggregation"
+type: software
+authors:
+  - name: "NEHC"
+version: 0.1.0
+date-released: 2026-08-30
+references:
+  - type: conference-paper
+    title: "Token-Based Affordance Grounding with Large Vision-Language Models"
+    authors:
+      - family-names: Lee
+        given-names: Seung il
+      - family-names: Lei
+        given-names: Qinqian
+      - family-names: Xu
+        given-names: Daguang
+      - family-names: Yang
+        given-names: Dong
+      - family-names: Tan
+        given-names: Robby T.
+      - family-names: Chen
+        given-names: Yixin
+      - family-names: Wang
+        given-names: Bo
+    year: 2026
+    conference:
+      name: European Conference on Computer Vision

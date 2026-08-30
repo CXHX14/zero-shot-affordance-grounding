@@ -1,0 +1,51 @@
+{
+  "cache_only": false,
+  "cache_provenance_commit": "d3a2824c0ee523af9bf4a16e5d31fbaf30255661",
+  "counts": {
+    "failed": 0,
+    "total": 316,
+    "valid": 316,
+    "zero_ground_truths": 1
+  },
+  "dataset_samples_discovered": 316,
+  "evaluate_only": true,
+  "fingerprint": "4c69db400355b4e14b88ff5147a094fa6d1489cb45ec1e05f9c771bc7563d98a",
+  "formal_protocol": true,
+  "git_commit": "3232beb4aed8933eec668cc5f907665479e899a4",
+  "methods": {
+    "adjacent2": {
+      "KLD": 1.0496525867958193,
+      "NSS": 1.5924829062442132,
+      "SIM": 0.4466736326637232
+    },
+    "spatial_top1": {
+      "KLD": 1.0778244161499055,
+      "NSS": 1.5562689715664897,
+      "SIM": 0.4435664952310002
+    }
+  },
+  "paper_difference": {
+    "absolute": {
+      "KLD": 0.02182441614990549,
+      "NSS": 0.0437310284335104,
+      "SIM": 0.015433504768999795
+    },
+    "relative": {
+      "KLD": 0.020667060748016563,
+      "NSS": 0.027331892770944,
+      "SIM": 0.033624193396513714
+    }
+  },
+  "paper_reference": {
+    "KLD": 1.056,
+    "NSS": 1.6,
+    "SIM": 0.459
+  },
+  "runtime": {
+    "fps": 1.0345901543781113,
+    "inference_seconds_total": 305.43495766199953,
+    "peak_vram_bytes": 7352853504,
+    "seconds_per_image": 0.9665663217151884,
+    "wall_seconds": 25.129164128999946
+  }
+}

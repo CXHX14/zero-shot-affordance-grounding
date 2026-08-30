@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-shot-affordance-grounding"
+version = "0.1.0"
+description = "Training-free affordance grounding with LVLM attention and local token-pair aggregation."
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=2.0,<3",
+  "scipy>=1.11",
+  "pillow>=10",
+  "opencv-python>=4.10",
+  "torch>=2.5",
+  "torchvision>=0.20",
+  "transformers==4.57.0",
+  "accelerate==1.8.1",
+  "qwen-vl-utils==0.0.11",
+]
+
+[project.optional-dependencies]
+analysis = ["matplotlib>=3.8", "pandas>=2.2"]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["tokag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "AGD20K Unseen",
+    "num_samples": 540,
+    "cache_records_validated": 540,
+    "zero_ground_truths": [],
+    "index_misses": 449,
+    "positive_NSS_regret": 449,
+    "rescued": 85,
+    "failed_rescue": 364,
+    "nonzero_gt_misses": 449,
+    "nonzero_gt_rescue_rate": 0.18930957683741648,
+    "error_subset": {
+      "n": 50,
+      "top1_NSS": 0.8869310346112114,
+      "ltpa_NSS": 1.0817921585676562,
+      "oracle_single_NSS": 1.9262755387405859,
+      "oracle_pair_NSS": 1.7469895524449988,
+      "oracle_hits": 0
+    },
+    "nonzero_gt_means": {
+      "spatial_top1_KLD": 1.0712710395211802,
+      "spatial_top1_SIM": 0.4527020862014687,
+      "spatial_top1_NSS": 1.4993040524158923,
+      "adjacent2_KLD": 1.048896196424524,
+      "adjacent2_SIM": 0.45650203550734136,
+      "adjacent2_NSS": 1.5293655762673628
+    },
+    "checks": "IDs, finite metrics, bootstrap seed42/50k, means, sign/Wilcoxon/dz, inclusion/rescue denominators, cache validation passed"
+  },
+  {
+    "dataset": "HICO-IIF",
+    "num_samples": 316,
+    "cache_records_validated": 316,
+    "zero_ground_truths": [
+      "hold/bottle/bottle_000341.jpg"
+    ],
+    "index_misses": 255,
+    "positive_NSS_regret": 254,
+    "rescued": 61,
+    "failed_rescue": 194,
+    "nonzero_gt_misses": 254,
+    "nonzero_gt_rescue_rate": 0.24015748031496062,
+    "error_subset": {
+      "n": 50,
+      "top1_NSS": 0.947782209226228,
+      "ltpa_NSS": 1.193423977542373,
+      "oracle_single_NSS": 1.9972185711499053,
+      "oracle_pair_NSS": 1.7967157641138354,
+      "oracle_hits": 0
+    },
+    "nonzero_gt_means": {
+      "spatial_top1_KLD": 1.08124608096308,
+      "spatial_top1_SIM": 0.44497464283490806,
+      "spatial_top1_NSS": 1.5612095079841612,
+      "adjacent2_KLD": 1.0529848172300917,
+      "adjacent2_SIM": 0.44809164419598907,
+      "adjacent2_NSS": 1.5975384075338774
+    },
+    "checks": "IDs, finite metrics, bootstrap seed42/50k, means, sign/Wilcoxon/dz, inclusion/rescue denominators, cache validation passed"
+  }
+]

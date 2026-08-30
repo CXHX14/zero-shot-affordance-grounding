@@ -1,0 +1,48 @@
+{
+  "aggregate": {
+    "average_tokens_KLD": 1.1134521416725476,
+    "average_tokens_NSS": 1.4550092919201,
+    "average_tokens_SIM": 0.43443168178896,
+    "first_token_KLD": 1.0768022726499962,
+    "first_token_NSS": 1.4963743848744966,
+    "first_token_SIM": 0.44434759665080636,
+    "spatial_top1_KLD": 1.0712710395211802,
+    "spatial_top1_NSS": 1.4993040524158923,
+    "spatial_top1_SIM": 0.4527020862014687,
+    "top5_tokens_KLD": 1.0868749598430083,
+    "top5_tokens_NSS": 1.4803650029264959,
+    "top5_tokens_SIM": 0.4439500890495807
+  },
+  "cache_diagnostics": {
+    "available": false
+  },
+  "counts": {
+    "valid": 540
+  },
+  "selected_token_index": {
+    "mean": 8.209259259259259,
+    "median": 11.0
+  },
+  "win_rates": {
+    "average_tokens": {
+      "KLD": 0.1925925925925926,
+      "NSS": 0.28888888888888886,
+      "SIM": 0.19444444444444445
+    },
+    "first_token": {
+      "KLD": 0.2796296296296296,
+      "NSS": 0.2814814814814815,
+      "SIM": 0.26666666666666666
+    },
+    "spatial_top1": {
+      "KLD": 0.46111111111111114,
+      "NSS": 0.3611111111111111,
+      "SIM": 0.45740740740740743
+    },
+    "top5_tokens": {
+      "KLD": 0.10555555555555556,
+      "NSS": 0.10185185185185185,
+      "SIM": 0.1259259259259259
+    }
+  }
+}

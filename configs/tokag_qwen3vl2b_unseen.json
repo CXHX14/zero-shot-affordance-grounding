@@ -1,0 +1,21 @@
+{
+  "dataset_root": "/path/to/AGD20K",
+  "output_dir": "results/main",
+  "model_name": "Qwen/Qwen3-VL-2B-Instruct",
+  "dtype": "bfloat16",
+  "attention_implementation": "eager",
+  "batch_size": 1,
+  "input_resolution": [1000, 1000],
+  "dataset_split": "unseen",
+  "clipseg_checkpoint": "CIDAS/clipseg-rd64-refined",
+  "clipseg_threshold": 0.15,
+  "system_prompt": "You are a helpful language and vision assistant.",
+  "prompt_template": "When people perform {action} with {object_name}, which part of the {object_name} is used for '{action}'? answer in one sentence.",
+  "max_new_tokens": 1024,
+  "do_sample": false,
+  "use_cache": true,
+  "refinement_mode": "clipseg_probability_official",
+  "postprocess_power": 0.75,
+  "gaussian_blur_ratio": 0.05,
+  "diagnostic": false
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Datasets, models and caches
+data/
+models/
+.cache/
+results/**/cache/
+results/**/*.npz
+results/**/*.pkl
+results/**/*.pt
+results/**/*.log
+
+# Generated diagnostics
+environment.txt
+results/smoke/
+docs/qa/
+~$*
